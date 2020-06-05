@@ -4,8 +4,8 @@ O processo de instalação
 2. Selecionar link para baixar a solução (programa de instalação da nossa solução)
 3. Executar o programa de instalação, onde uma tela 
 será exibida para o usuário com opções
-3.1. Opção 1: diretório de instalação, por padrão será  C:\Arquivo de Programas\my-git-usage-evidences, para onde os arquivos do programa serão copiados
-3.2. Opção 2: Botão "Iniciar instalação"
+*. Opção 1: diretório de instalação, por padrão será  C:\Arquivo de Programas\my-git-usage-evidences, para onde os arquivos do programa serão copiados
+*. Opção 2: Botão "Iniciar instalação"
 4. Ao iniciar a instalação, uma barra de progresso deverá ser exibida refletindo o percentual de avanço da instalação, onde quando concluído será exibido um checkbox "Iniciar aplicação ao fechar" e um botão "Fechar", que encerrará a aplicação. Se o checkbox tiver sido marcado, a aplicação deverá ser iniciada automaticamente.
 5. O processo de instalação fará o seguinte:
 5.1. Criar pasta my-git-usage-evidences dentro do menu Inicial do Windows
