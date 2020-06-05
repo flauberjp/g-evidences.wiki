@@ -8,9 +8,9 @@ será exibida para o usuário com opções
 * Opção 2: Botão "Iniciar instalação"
 4. Ao iniciar a instalação, uma barra de progresso deverá ser exibida refletindo o percentual de avanço da instalação, onde quando concluído será exibido um checkbox "Iniciar aplicação ao fechar" e um botão "Fechar", que encerrará a aplicação. Se o checkbox tiver sido marcado, a aplicação deverá ser iniciada automaticamente.
 5. O processo de instalação fará o seguinte:
-5.1. Criar pasta my-git-usage-evidences dentro do menu Inicial do Windows
-5.2. Criar um link chamado "my-git-usage-evidences" que iniciará de fato a nossa solução
-5.3. Criar um link "Uninstall" que desfazerá o que foi feito no processo de instalação
+* Criar pasta my-git-usage-evidences dentro do menu Inicial do Windows
+* Criar um link chamado "my-git-usage-evidences" que iniciará de fato a nossa solução
+* Criar um link "Uninstall" que desfazerá o que foi feito no processo de instalação
 
 A execução do programa
 =====================
