@@ -1,11 +1,14 @@
-O código abaixo foi baseado em [https://learn-java-by-example.com/java/add-checkbox-items-jlist/](https://learn-java-by-example.com/java/add-checkbox-items-jlist/) e mostra como foi feita a listagem e seleção dos projetos git utilizando bibliotecas como JList e JCheckBox
+O código abaixo foi baseado em [https://learn-java-by-example.com/java/add-checkbox-items-jlist/](https://learn-java-by-example.com/java/add-checkbox-items-jlist/) e mostra como foi feita a listagem e seleção dos projetos git utilizando bibliotecas como JList e JCheckBox.
 
 1. Primeiramente é preciso criar a lista JList colocando o tipo de dados representado pelos diretórios Git obtidos pela varredura feita previamente
+
 `JList<GitDir> list = new JList<GitDir>();
-    scrollPane.setViewportView(list);`
+scrollPane.setViewportView(list);`
+
 
 2. Precisa-se agora criar a classe GitDir citada acima
-`public class GitDir {
+` 
+  public class GitDir {
 	  private String path;
 	   private boolean isSelected = false;
 	 
@@ -28,7 +31,8 @@ O código abaixo foi baseado em [https://learn-java-by-example.com/java/add-chec
 	   public String toString() {
 	      return path;
 	   }
-}`
+}
+`
 
 3. É preciso também criar uma modelo para o JList que adicionará os objetos GitDir à JList
 `private static DefaultListModel<GitDir> listModel = new DefaultListModel();
