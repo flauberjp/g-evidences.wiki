@@ -51,51 +51,54 @@ public static DefaultListModel<GitDir> getListModel() {
 
 
 4. Agora cria-se uma classe para renderizar o modelo à lista JList
-`public class GitDirListRenderer extends JCheckBox implements
-ListCellRenderer<GitDir> {
-	 
-@Override
-public Component getListCellRendererComponent(
-   JList<? extends GitDir> list, GitDir value,
-   int index, boolean isSelected, boolean cellHasFocus) {
-setEnabled(list.isEnabled());
-setSelected(value.isSelected());
-setFont(list.getFont());
-setBackground(list.getBackground());
-setForeground(list.getForeground());
-setText(value.toString());
-return this;
+```
+public class GitDirListRenderer extends JCheckBox implements ListCellRenderer<GitDir> {
+ 
+  @Override
+  public Component getListCellRendererComponent(
+      JList<? extends GitDir> list, GitDir value,
+      int index, boolean isSelected, boolean cellHasFocus) {
+    setEnabled(list.isEnabled());
+    setSelected(value.isSelected());
+    setFont(list.getFont());
+    setBackground(list.getBackground());
+    setForeground(list.getForeground());
+    setText(value.toString());
+    return this;
+  }
 }
-}`
+```
 
 5. Após isso coloca-se dentro do evento do botão que escolherá a pasta pai dos projetos Git o seguinte código
-` //Build the model from previous Git Path using GitDir Class
-          Util.buildDefaultListModel();
+``` 
+// Build the model from previous Git Path using GitDir Class
+Util.buildDefaultListModel();
           
-       // Set a JList containing GitDir's
-          list.setModel(Util.getListModel());
+// Set a JList containing GitDir's
+list.setModel(Util.getListModel());
           
-          System.out.println(Util.getListModel()); //
+System.out.println(Util.getListModel()); //
           
-       // Use a GitDirListRenderer to renderer list cells
-          list.setCellRenderer(new GitDirListRenderer());
-          list.setSelectionMode(ListSelectionModel.SINGLE_SELECTION);` 
+// Use a GitDirListRenderer to renderer list cells
+list.setCellRenderer(new GitDirListRenderer());
+list.setSelectionMode(ListSelectionModel.SINGLE_SELECTION);
+``` 
 
 6. Por fim é preciso criar o evento de click para ativar ou desativar a flag da classe GirDir
-` // Add a mouse listener to handle changing selection
-    list.addMouseListener(new MouseAdapter() {
-       public void mouseClicked(MouseEvent event) {
-          JList<GitDir> list =
-             (JList<GitDir>) event.getSource();
+``` 
+// Add a mouse listener to handle changing selection
+list.addMouseListener(new MouseAdapter() {
+  public void mouseClicked(MouseEvent event) {
+    JList<GitDir> list = (JList<GitDir>) event.getSource();
 
-          // Get index of item clicked
-          int index = list.locationToIndex(event.getPoint());
-          GitDir item = (GitDir) list.getModel()
-                .getElementAt(index);
+    // Get index of item clicked
+    int index = list.locationToIndex(event.getPoint());
+    GitDir item = (GitDir) list.getModel().getElementAt(index);
 
-          // Toggle selected state
-          item.setSelected(!item.isSelected());
+    // Toggle selected state
+    item.setSelected(!item.isSelected());
 
-          // Repaint cell
-          list.repaint(list.getCellBounds(index, index));` 
+    // Repaint cell
+    list.repaint(list.getCellBounds(index, index));
+``` 
 
