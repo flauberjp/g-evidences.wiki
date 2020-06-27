@@ -35,17 +35,19 @@ public class GitDir {
 ```
 
 3. É preciso também criar uma modelo para o JList que adicionará os objetos GitDir à JList
-`private static DefaultListModel<GitDir> listModel = new DefaultListModel();
+```
+private static DefaultListModel<GitDir> listModel = new DefaultListModel();
+
 //Build ListModel containing gitDir's
-  public static DefaultListModel<GitDir> buildDefaultListModel() {
-	  gitDirList.forEach(gitDir->listModel.addElement(gitDir));
-	 
-	    return listModel;
-	  }
+public static DefaultListModel<GitDir> buildDefaultListModel() {
+  gitDirList.forEach(gitDir->listModel.addElement(gitDir)); 
+  return listModel;
+}
   
-  public static DefaultListModel<GitDir> getListModel() {
-	    return listModel;
-	  }`
+public static DefaultListModel<GitDir> getListModel() {
+  return listModel;
+}
+```
 
 
 4. Agora cria-se uma classe para renderizar o modelo à lista JList
