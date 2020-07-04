@@ -1,6 +1,6 @@
 **ATENÇÃO**: 
 * O programa de instalação atual suporta apenas o sistema operacional Windows 10.
-* Ele requer que o Java 11 esteja acessível do sistema
+* Ele requer que o Java 11 esteja acessível no sistema
 
 Para simplificar a geração do instalador, e permitir que isso seja feito por qualquer um interessado, e também para reusar os arquivos de configuração gerados pelo Inno Setup e Launch4j, vamos todos ter o projeto da nossa solução clonado no _C:\\_, ou seja, assumimos que nossa solução esta no diretório _C:\my-git-usage-evidences_
 
