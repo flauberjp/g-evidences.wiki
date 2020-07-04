@@ -1,0 +1,12 @@
+O programa de instalação atual mira apenas o sistema operacional Windows 10.
+
+Setup:
+* Vamos precisar dos dois softwares abaixo. Instalei-os na sua máquina.
+  *  [Inno Setup](https://jrsoftware.org/isinfo.php). Utilizamos a versão 6.0.5 (u). Este programa gera o programa de instalação, fazendo entre outras coisas a reunião de todos os arquivos necessário para usar a solução e colocando-os no sistema nos lugares esperados. Faz configuração no registro do sistema operacional também.
+  *  [Launch4j](http://launch4j.sourceforge.net/). Utilizamos a versão 3.12. Ele transforma um jar em um executável. Com ele configuramos o executável a aceitar parametros de linha de comando. Com um executável, podemos configurar depois o executável a ser rodado co permissões de administraodr, etc.
+* Precisamos também do fat-jar da nossa solução.
+  * O fat-jar deve estar com a main class configurada para a classe _io.github.flauberjp.EvidenceGenerator_ no _pom.xml_. Geramos-o usando em sequência os maven lifecycles clean e package. Com isso o fat-jar é gerado em: my-git-usage-evidences\target\my-git-usage-evidences-jar-with-dependencies.jar
+* 
+
+Passos:
+1. Precisamos de um fat-jar, com a main class configurada para a classe _io.github.flauberjp.EvidenceGenerator_. Geramos-o usando em sequência os maven lifecycles clean e package. Com isso o fat-jar é gerado em: my-git-usage-evidences\target\my-git-usage-evidences-jar-with-dependencies.jar
