@@ -11,6 +11,10 @@ Setup:
 
 
 Passos:
-1. Execute o Launch4j
+1. Execute o programa Launch4j
 1. Usando o botão _Open configuration_, importe o arquivo de configuração dele localizado em: _C:\my-git-usage-evidences\extras\gerar_muge.exe.xml_
-1. Clique no botão _Build wrapper_, o que gera o executável da nossa solução em _ C:\my-git-usage-evidences\extras\output\mgue.exe_
+1. Clique no botão _Build wrapper_, o que gera o executável da nossa solução em _C:\my-git-usage-evidences\extras\output\mgue.exe_
+1. Pode fechar o programa Launch4j
+1. Execute o programa Inno Setup
+1. Se a tela de Welcome aparecer, pode clicar no botão _Cancel_
+1. Clique no botão _Open_ e escolha o script de instalação localizado em: _C:\my-git-usage-evidences\extras\Script gerador do programa de instalação.iss_
