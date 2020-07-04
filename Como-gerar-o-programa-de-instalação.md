@@ -18,3 +18,4 @@ Passos:
 1. Execute o programa Inno Setup
 1. Se a tela de Welcome aparecer, pode clicar no botão _Cancel_
 1. Clique no botão _Open_ e escolha o script de instalação localizado em: _C:\my-git-usage-evidences\extras\Script gerador do programa de instalação.iss_
+1. Clique no menu Build -> Compile para gerar o instalador, o que gera o instalador da nossa solução em _C:\my-git-usage-evidences\extras\output\my-git-usage-evidences-inst-win64.exe_
