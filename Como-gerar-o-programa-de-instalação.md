@@ -1,4 +1,4 @@
-**ATENÇÃO**: O programa de instalação atual mira apenas o sistema operacional Windows 10.
+**ATENÇÃO**: O programa de instalação atual suporta apenas o sistema operacional Windows 10.
 
 Para simplificar a geração do instalador, e permitir que isso seja feito por qualquer um interessado, e também para reusar os arquivos de configuração gerados pelo Inno Setup e Launch4j, vamos todos ter o projeto da nossa solução clonado no _C:\_, ou seja, assumimos que nossa solução esta no diretório _C:\my-git-usage-evidences_
 
