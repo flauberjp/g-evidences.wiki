@@ -19,5 +19,5 @@ Passos:
 1. Pode fechar o programa Launch4j
 1. Execute o programa Inno Setup
 1. Se a tela de Welcome aparecer, pode clicar no botão _Cancel_
-1. Clique no botão _Open_ e escolha o script de instalação localizado em: _C:\my-git-usage-evidences\extras\Script gerador do programa de instalação.iss_. **ATENÇÃO**: Para saber como esse script foi gerado, verifique em [Como gerar o programa de instalação dos executáveis usando o Inno Setup]()
+1. Clique no botão _Open_ e escolha o script de instalação localizado em: _C:\my-git-usage-evidences\extras\Script gerador do programa de instalação.iss_. **ATENÇÃO**: Para saber como esse script foi gerado, verifique em [Como gerar o programa de instalação dos executáveis usando o Inno Setup](https://github.com/flauberjp/my-git-usage-evidences/wiki/Como-gerar-o-programa-de-instala%C3%A7%C3%A3o-dos-execut%C3%A1veis-usando-o-Inno-Setup)
 1. Clique no menu Build -> Compile para gerar o instalador, o que gera o instalador da nossa solução em _C:\my-git-usage-evidences\extras\output\my-git-usage-evidences-inst-win64.exe_. Esse instalador pode ser distribuído pelos os usuários da nossa solução.
