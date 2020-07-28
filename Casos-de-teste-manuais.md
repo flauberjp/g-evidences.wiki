@@ -53,3 +53,21 @@ Passos:
 
 Resultado:
 - Como o hook em c:\tmp999\projetoTemp2\.git\hooks\pre-commit é igual ao gerado pelo programa no passo 6, o programa aceitará nossa cópia sem sugerir intervenção manual
+
+Casos de teste: Hook existente criado pelo usuário requer intervenção manual
+----------------------------------
+Pré-requisito:
+1. Git instalado localmente;
+2. Projeto my-git-usage-evidences instalado.
+
+Passos:
+1. Crie um diretório qualquer, por exemplo, c:\tmp999
+2. Crie um diretório com um arquivo com qualquer conteúdo, por exemplo, c:\tmp999\projetoTemp. O arquivo pode ser output.txt, insira uma string qualquer dentro dele
+3. Acesse a pasta c:\tmp999\projetoTemp e digite o comando "git init", o que criará a pasta c:\tmp999\projetoTemp\.git
+4. Crie o arquivo c:\tmp999\projetoTemp\.git\hooks\pre-commit com algum conteúdo aleatório
+5. Execute o programa my-git-usage-evidences, daí clique no botão "Selecionar a Pasta Pai dos Projetos Git para análise" e selecione a pasta c:\tmp999
+6. Como "c:\tmp999\projetoTemp" já contém o hook pre-commit, ele já estará marcado 
+7. Clique o botão "Aplicar configurações", aguarde a janela indicando que as configurações foram aplicadas ser exibida. 
+
+Resultado:
+- Uma janela será exibida indicando que o projeto c:\tmp999\projetoTemp precisa de uma intervenção manual por parte do usuário, indicando a inserção de uma linha de comando no mesmo, indicada também na mensagem
