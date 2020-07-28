@@ -64,7 +64,7 @@ Passos:
 1. Crie um diretório qualquer, por exemplo, c:\tmp999
 2. Crie um diretório com um arquivo com qualquer conteúdo, por exemplo, c:\tmp999\projetoTemp. O arquivo pode ser output.txt, insira uma string qualquer dentro dele
 3. Acesse a pasta c:\tmp999\projetoTemp e digite o comando "git init", o que criará a pasta c:\tmp999\projetoTemp\.git
-4. Crie o arquivo c:\tmp999\projetoTemp\.git\hooks\pre-commit com algum conteúdo aleatório
+4. Crie o arquivo c:\tmp999\projetoTemp\\.git\hooks\pre-commit com algum conteúdo aleatório
 5. Execute o programa my-git-usage-evidences, daí clique no botão "Selecionar a Pasta Pai dos Projetos Git para análise" e selecione a pasta c:\tmp999
 6. Como "c:\tmp999\projetoTemp" já contém o hook pre-commit, ele já estará marcado 
 7. Clique o botão "Aplicar configurações", aguarde a janela indicando que as configurações foram aplicadas ser exibida. 
