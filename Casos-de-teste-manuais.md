@@ -71,3 +71,11 @@ Passos:
 
 Resultado:
 - Uma janela será exibida indicando que o projeto c:\tmp999\projetoTemp precisa de uma intervenção manual por parte do usuário, indicando a inserção de uma linha de comando no mesmo, indicada também na mensagem
+
+Casos de teste: Projeto Git previamente configurado deve ter hook removido caso sua configuração seja desfeita e o hook tenha formato padrão
+----------------------------------
+A definir
+
+Casos de teste: Projeto Git previamente configurado deve ter comando principal removido do hook customizado do usuário caso sua configuração seja desfeita
+----------------------------------
+A definir
