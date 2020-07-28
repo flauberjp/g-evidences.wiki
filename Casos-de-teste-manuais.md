@@ -1,4 +1,4 @@
-Casos de teste: Projetos do Github não são listados
+Caso de teste: Projetos do Github não são listados
 ----------------------------------
 Pré-requisito:
 1. Git instalado localmente;
@@ -13,7 +13,7 @@ Use este comando: git clone https://github.com/rest-assured/rest-assured.git
 Resultado:
 - Uma analise será realizada, e no final nenhuma pasta deve ser listada em "Projetos Git detectados"
 
-Casos de teste: Hook é gerado em um projeto Git
+Caso de teste: Hook é gerado em um projeto Git
 ----------------------------------
 Pré-requisito:
 1. Git instalado localmente;
@@ -31,7 +31,7 @@ Resultado:
 - Uma janela indicando que as configurações foram aplicadas é exibida. Na pasta "c:\tmp999\projetoTemp\.git\hooks" foi criado um arquivo chamado "pre-commit"
 
 
-Casos de teste: Hook original existente não requer intervenção manual
+Caso de teste: Hook original existente não requer intervenção manual
 ----------------------------------
 Pré-requisito:
 1. Git instalado localmente;
@@ -54,7 +54,7 @@ Passos:
 Resultado:
 - Como o hook em c:\tmp999\projetoTemp2\.git\hooks\pre-commit é igual ao gerado pelo programa no passo 6, o programa aceitará nossa cópia sem sugerir intervenção manual
 
-Casos de teste: Hook existente criado pelo usuário requer intervenção manual
+Caso de teste: Hook existente criado pelo usuário requer intervenção manual
 ----------------------------------
 Pré-requisito:
 1. Git instalado localmente;
@@ -72,10 +72,10 @@ Passos:
 Resultado:
 - Uma janela será exibida indicando que o projeto c:\tmp999\projetoTemp precisa de uma intervenção manual por parte do usuário, indicando a inserção de uma linha de comando no mesmo, indicada também na mensagem
 
-Casos de teste: Projeto Git previamente configurado deve ter hook removido caso sua configuração seja desfeita e o hook tenha formato padrão
+Caso de teste: Projeto Git previamente configurado deve ter hook removido caso sua configuração seja desfeita e o hook tenha formato padrão
 ----------------------------------
 A definir
 
-Casos de teste: Projeto Git previamente configurado deve ter comando principal removido do hook customizado do usuário caso sua configuração seja desfeita
+Caso de teste: Projeto Git previamente configurado deve ter comando principal removido do hook customizado do usuário caso sua configuração seja desfeita
 ----------------------------------
 A definir
