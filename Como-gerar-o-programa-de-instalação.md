@@ -13,7 +13,7 @@ Setup:
 
 
 Passos:
-1. Antes de qualquer coisa, vamos precisar do fat-jar atualizado. Espera-se que o fat-jar esteja no seguinte caminho: C:\my-git-usage-evidences\target\my-git-usage-evidences-jar-with-dependencies.jar. Para gera-lo use o maven, usando os lifecycles _clean_ e _package_
+1. Antes de qualquer coisa, vamos precisar do fat-jar atualizado. Espera-se que o fat-jar esteja no seguinte caminho: C:\my-git-usage-evidences\target\my-git-usage-evidences-jar-with-dependencies.jar. Para gera-lo use o maven, usando os lifecycles _clean_ e _package_. ATENÇÃO: confirme que a versão no POM.xml esta correta.
 1. Execute o programa Launch4j
 1. Usando o botão _Open configuration_, importe o arquivo de configuração dele localizado em: _C:\my-git-usage-evidences\extras\gerar_muge.exe.xml_. **ATENÇÃO**: Para saber como esse arquivo de configuração foi gerado, verifique em [Como gerar os executáveis usando o Launch4j](https://github.com/flauberjp/my-git-usage-evidences/wiki/Como-gerar-os-execut%C3%A1veis-usando-o-Launch4j)
 1. Clique no botão _Build wrapper_, o que gera o executável da nossa solução em _C:\my-git-usage-evidences\extras\output\mgue.exe_
