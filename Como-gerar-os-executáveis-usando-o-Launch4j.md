@@ -2,7 +2,7 @@
   * Configuração geral
     * Na aba "JRE"
       * Em Bundled JRE path, digite jre e marque 64-bit
-        * Isso implica que no mesmo diretório onde localiza-se o .jar que estamos transformando em executável temos uma pasta chamada jre 
+        * Isso implica que no mesmo diretório onde localiza-se o .jar que estamos transformando em executável temos uma pasta chamada jre para onde copiamos previamente as pastas bin e lib de uma jre oficial
       * Na seção "Search options", marque o campo "Min JRE version" igual a 11, na mesma linha escolha a opção _Only use private JDK runtimes_
   * Executável mgue.exe (mgue comes from my-git-usage-evidences)  (configuração disponível em: c:\my-git-usage-evidences\extras\gerar_muge.exe.xml)
     * Inicie o Launch4j
