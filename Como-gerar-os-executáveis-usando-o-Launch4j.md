@@ -1,12 +1,14 @@
 * Usar o Launch4j para transformar o jar em executáveis 
   * Configuração geral
-    * Na aba "JRE", na seção "Search options", marque o campo "Min JRE version" igual a 11
+    * Na aba "JRE"
+      * Em Bundled JRE path, digite jre e marque 64-bit
+        * Isso implica que no mesmo diretório onde localiza-se o .jar que estamos transformando em executável temos uma pasta chamada jre 
+      * Na seção "Search options", marque o campo "Min JRE version" igual a 11, na mesma linha escolha a opção _Only use private JDK runtimes_
   * Executável mgue.exe (mgue comes from my-git-usage-evidences)  (configuração disponível em: c:\my-git-usage-evidences\extras\gerar_muge.exe.xml)
     * Inicie o Launch4j
     * Na aba Basic, o campo "Dont' wrap the jar, lanch only' deve estar desmarcado
     * O campo "Jar" deve apontar para o fat jar da nossa solução. Normalmente ele se encontra em: C:\my-git-usage-evidences\target\my-git-usage-evidences-jar-with-dependencies.jar
     * O campo "Output file" deve conter o valor C:\my-git-usage-evidences\extras\output\mgue.exe
-    * Na aba Header, escolha como Header type Console
     * Salve essa configuração clicando no botão "Save configuration"
     * Gere o .exe clicando no botão "Build wrapper"
 
