@@ -15,8 +15,6 @@
 * Em Application Files
   * Configure Application main executable file igual a my-git-usage-evidences\mgue.exe
   * Marque o campo Allow user to start the application after Setup has finished
-  * Em Other application files, clique em Add Folder e adicione a pasta que contém a jre requerida pelo nosso programa. Deve ser uma jre vesão 11.
-    * Vamos adicionar a pasta que contém a jre. Essa pasta deve ter sido criada previamente por nós, é uma pasta que contém apenas uma subpasta, nomeada jre, para onde copiamos as pastas bin e lib de uma jre oficial
   * Clique Next
 * Em Application Shortcuts
   * Desmarque a opção Create a shortcut to the main executable in the common Start Menu Programs folder
