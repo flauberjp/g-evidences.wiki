@@ -11,7 +11,7 @@ Setup:
 * Precisamos também do fat-jar da nossa solução.
   * O fat-jar deve estar com a main class configurada para a classe _io.github.flauberjp.EvidenceGenerator_ no _pom.xml_. Geramos-o usando em sequência os maven lifecycles clean e package. Com isso o fat-jar é gerado em: _C:\my-git-usage-evidences\target\my-git-usage-evidences-jar-with-dependencies.jar_
 * Precisamos criar um diretório jre no mesmo diretório onde localiza-se do .jar (_C:\my-git-usage-evidences\target_) para dentro da qual copiamos as pastas bin e lib de uma jre oficial. Isso é usado pelo programa Launch4j.
-  * Garanta que exista uma pasta chamada _C:\my-git-usage-evidences\extras\Input\jre_ e que dentro dela exista uma subpasta também chamada jre e cujo conteúdo são pastas bin e lib de uma jre oficial. Isso é usado pelo programa Inno Setup.
+* Garanta que exista uma pasta chamada _C:\my-git-usage-evidences\extras\Input\jre_ e que dentro dela exista uma subpasta também chamada jre e cujo conteúdo são pastas bin e lib de uma jre oficial. Isso é usado pelo programa Inno Setup.
 
 
 Passos:
