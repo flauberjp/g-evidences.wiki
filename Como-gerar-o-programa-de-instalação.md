@@ -1,6 +1,6 @@
 **ATENÇÃO**: 
 * O programa de instalação atual suporta apenas o sistema operacional Windows 10.
-* Como ele requer o Java 11, nosso programa de instalação instalará também uma jre, para dispensar que na máquina do usuário final tenha uma jre previamente instalada.
+* Para o programa funcionar mesmo depois de instalado, é requerido que o Java 11 esteja instalado.
 
 Para simplificar a geração do instalador, e permitir que isso seja feito por qualquer um interessado, e também para reusar os arquivos de configuração gerados pelo Inno Setup e Launch4j, vamos todos ter o projeto da nossa solução clonado no _C:\\_, ou seja, assumimos que nossa solução esta no diretório _C:\my-git-usage-evidences_
 
@@ -10,8 +10,6 @@ Setup:
   *  [Launch4j](http://launch4j.sourceforge.net/). Utilizamos a versão 3.12. Ele transforma um jar em um executável. Com ele configuramos o executável a aceitar parametros de linha de comando. Com um executável, podemos configurar depois o executável a ser rodado co permissões de administraodr, etc.
 * Precisamos também do fat-jar da nossa solução.
   * O fat-jar deve estar com a main class configurada para a classe _io.github.flauberjp.EvidenceGenerator_ no _pom.xml_. Geramos-o usando em sequência os maven lifecycles clean e package. Com isso o fat-jar é gerado em: _C:\my-git-usage-evidences\target\my-git-usage-evidences-jar-with-dependencies.jar_
-* Precisamos criar um diretório jre no mesmo diretório onde localiza-se do .jar (_C:\my-git-usage-evidences\target_) para dentro da qual copiamos as pastas bin e lib de uma jre oficial. Isso é usado pelo programa Launch4j.
-* Garanta que exista uma pasta chamada _C:\my-git-usage-evidences\extras\Input\jre_ e que dentro dela exista uma subpasta também chamada jre e cujo conteúdo são pastas bin e lib de uma jre oficial. Isso é usado pelo programa Inno Setup.
 
 
 Passos:
