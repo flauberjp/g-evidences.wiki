@@ -1,3 +1,3 @@
-Welcome to the my-git-usage-evidences wiki!
+Welcome to the g-evidences wiki!
 
 
